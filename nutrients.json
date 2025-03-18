@@ -1,0 +1,14 @@
+{
+    "anemia": {
+        "recommendation": "You should eat foods rich in iron such as spinach, red meat, and lentils."
+    },
+    "osteoporosis": {
+        "recommendation": "Consume more calcium-rich foods like dairy, leafy greens, and fortified cereals."
+    },
+    "diabetes": {
+        "recommendation": "Focus on high-fiber foods and complex carbohydrates such as whole grains, beans, and vegetables."
+    },
+    "scurvy": {
+        "recommendation": "Eat fruits high in vitamin C like oranges, strawberries, and kiwi."
+    }
+}
