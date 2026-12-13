@@ -1,0 +1,80 @@
+{
+  "id": "aceabce4-c93a-4d63-b253-92d83a09150d",
+  "name": "RequestMealForNutrient",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [
+        {
+          "id": "b9884244-5680-46ae-84f6-52d655baf131",
+          "name": "nutrient",
+          "required": false,
+          "dataType": "@nutrient",
+          "value": "$nutrient",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [
+            {
+              "lang": "en",
+              "value": "Which nutrient are you looking to boost?"
+            }
+          ],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        },
+        {
+          "id": "17c1f114-c0f5-49e6-85b9-eef7a8657d94",
+          "name": "mealtype",
+          "required": false,
+          "dataType": "@mealtype",
+          "value": "$mealtype",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        },
+        {
+          "id": "53b403cb-f332-4a57-bd7b-63a77def6b46",
+          "name": "diet_type",
+          "required": false,
+          "dataType": "@diet_type",
+          "value": "$diet_type",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "en",
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

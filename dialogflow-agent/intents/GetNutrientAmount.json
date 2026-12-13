@@ -1,0 +1,62 @@
+{
+  "id": "9341f1f4-c6e4-4a3a-83b6-baff346d9645",
+  "name": "GetNutrientAmount",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "getNutrientAmount",
+      "affectedContexts": [
+        {
+          "name": "awaiting_user_profile",
+          "lifespan": 5
+        },
+        {
+          "name": "awaiting_rdi",
+          "lifespan": 5
+        }
+      ],
+      "parameters": [
+        {
+          "id": "5feadb3c-b05d-48ea-ba04-e2d8173c8f98",
+          "name": "nutrient",
+          "required": false,
+          "dataType": "@nutrient",
+          "value": "$nutrient",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        },
+        {
+          "id": "ceb02ed1-7b7e-4be5-8876-b9ab0305006c",
+          "name": "food",
+          "required": false,
+          "dataType": "@food",
+          "value": "$food",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

@@ -1,1 +1,7 @@
-flask
+Flask>=3.0
+gunicorn>=22.0
+google-cloud-dialogflow>=2.30
+requests>=2.31
+pandas>=2.1
+rapidfuzz>=3.6
+beautifulsoup4>=4.12

@@ -1,0 +1,359 @@
+{
+  "vitamin_a": {
+    "name": "Vitamin A",
+    "role": "Supports the immune system, vision in dim light, and keeps skin and mucous membranes healthy.",
+    "sources": [
+      "cheese",
+      "eggs",
+      "oily fish",
+      "fortified low-fat spreads",
+      "milk and yoghurt",
+      "liver and liver products (avoid if pregnant)",
+      "spinach",
+      "carrots",
+      "sweet potatoes",
+      "red peppers",
+      "mango",
+      "papaya",
+      "apricots"
+    ],
+    "rdi": "700µg/day for men, 600µg/day for women",
+    "deficiency": "Can impair immune function, vision (especially in dim light), and skin health.",
+    "overdose": "More than 1.5mg/day over many years may weaken bones. Pregnant women should avoid high intake due to risk to unborn baby."
+  },
+  "vitamin_b": {
+    "name": "Vitamin B",
+    "role": "Group of vitamins involved in energy release, red blood cell production, and nervous system health.",
+    "sources": [
+      "wholegrains",
+      "meat",
+      "eggs",
+      "dairy",
+      "leafy greens",
+      "legumes",
+      "fortified cereals"
+    ],
+    "rdi": "Varies by B-vitamin (see B1–B12 breakdowns)",
+    "deficiency": "Can cause fatigue, anaemia, nervous system disorders depending on type of B-vitamin lacking.",
+    "overdose": "High doses of some B vitamins (e.g. B6) can cause nerve damage; others are generally low-risk."
+  },
+  "vitamin_c": {
+    "name": "Vitamin C",
+    "role": "Protects cells, maintains skin, blood vessels, bones, and helps with wound healing.",
+    "sources": [
+      "oranges",
+      "orange juice",
+      "peppers",
+      "strawberries",
+      "blackcurrants",
+      "broccoli",
+      "brussels sprouts",
+      "potatoes"
+    ],
+    "rdi": "40mg/day for adults (19–64)",
+    "deficiency": "Leads to scurvy — symptoms include fatigue, gum disease, joint pain, and poor wound healing.",
+    "overdose": "More than 1,000mg/day may cause stomach pain, diarrhoea, and flatulence."
+  },
+  "vitamin_d": {
+    "name": "Vitamin D",
+    "role": "Regulates calcium and phosphate for healthy bones, teeth, and muscles.",
+    "sources": [
+      "sunlight (skin exposure)",
+      "oily fish",
+      "red meat",
+      "liver (avoid if pregnant)",
+      "egg yolks",
+      "fortified fat spreads",
+      "fortified breakfast cereals"
+    ],
+    "rdi": "10µg/day for adults and children 1+; 8.5–10µg/day for infants",
+    "deficiency": "Can cause rickets in children and osteomalacia (bone pain) in adults.",
+    "overdose": "Excess can cause calcium buildup (hypercalcaemia), damaging bones, kidneys, and heart. Max: 100µg/day for adults."
+  },
+  "vitamin_e": {
+    "name": "Vitamin E",
+    "role": "Maintains skin and eye health and strengthens the immune system.",
+    "sources": [
+      "plant oils (sunflower, olive, rapeseed, corn)",
+      "nuts and seeds",
+      "wheatgerm"
+    ],
+    "rdi": "4mg/day for men, 3mg/day for women",
+    "deficiency": "Rare; may affect nerve and muscle function.",
+    "overdose": "Not enough evidence on high doses. Up to 540mg/day is unlikely to be harmful."
+  },
+  "vitamin_k": {
+    "name": "Vitamin K",
+    "role": "Supports blood clotting and may help maintain bone health.",
+    "sources": [
+      "green leafy vegetables (spinach, broccoli)",
+      "vegetable oils",
+      "cereal grains",
+      "meat",
+      "dairy"
+    ],
+    "rdi": "1µg/kg body weight per day (e.g. 65kg = 65µg/day)",
+    "deficiency": "Rare but can cause excessive bleeding or poor clotting.",
+    "overdose": "Little evidence on risks. Up to 1mg/day in supplements is unlikely to cause harm."
+  },
+  "iron": {
+    "name": "Iron",
+    "role": "Essential for red blood cell formation and oxygen transport.",
+    "sources": [
+      "liver (avoid if pregnant)",
+      "red meat",
+      "beans (e.g. kidney, chickpeas)",
+      "nuts",
+      "dried fruit",
+      "fortified breakfast cereals",
+      "soybean flour"
+    ],
+    "rdi": "8.7mg/day for men and women 50+; 14.8mg/day for women 19–49",
+    "deficiency": "Can cause iron deficiency anaemia — symptoms include tiredness, pale skin, and breathlessness.",
+    "overdose": "Over 20mg/day may cause constipation, nausea, and stomach pain. Very high doses can be fatal (especially in children)."
+  },
+  "zinc": {
+    "name": "Zinc",
+    "role": "Supports cell growth, wound healing, enzyme activity, and metabolism of nutrients.",
+    "sources": [
+      "meat",
+      "shellfish",
+      "dairy (e.g. cheese)",
+      "bread",
+      "cereal products (e.g. wheatgerm)"
+    ],
+    "rdi": "9.5mg/day for men, 7mg/day for women",
+    "deficiency": "Can impair immune function, delay wound healing, and cause hair loss.",
+    "overdose": "Too much zinc reduces copper absorption → can cause anaemia and weak bones. Max safe dose: 25mg/day."
+  },
+  "calcium": {
+    "name": "Calcium",
+    "role": "Helps build and maintain strong bones and teeth, regulates muscle contractions, and supports normal blood clotting.",
+    "sources": [
+      "milk",
+      "cheese",
+      "yoghurt",
+      "green leafy vegetables (e.g. broccoli, cabbage)",
+      "tofu",
+      "fortified foods (e.g. plant-based drinks)"
+    ],
+    "rdi": "700mg/day for adults (19+)",
+    "deficiency": "Can lead to weakened bones and increase the risk of osteoporosis.",
+    "overdose": "Too much calcium (over 1,500mg/day) can cause stomach pain and diarrhoea."
+  },
+  "iodine": {
+    "name": "Iodine",
+    "role": "Helps make thyroid hormones, which maintain metabolism, growth and development.",
+    "sources": [
+      "fish",
+      "shellfish",
+      "dairy products"
+    ],
+    "rdi": "140µg/day for adults",
+    "deficiency": "Can cause goitre and problems with metabolism and development.",
+    "overdose": "Taking too much can alter thyroid function. Avoid high-dose iodine supplements unless prescribed."
+  },
+  "magnesium": {
+    "name": "Magnesium",
+    "role": "Helps turn food into energy and supports normal function of the parathyroid glands.",
+    "sources": [
+      "spinach",
+      "nuts",
+      "wholemeal bread"
+    ],
+    "rdi": "300mg/day for men; 270mg/day for women",
+    "deficiency": "Can cause nausea, muscle cramps, and fatigue.",
+    "overdose": "More than 400mg/day in supplements may cause diarrhoea."
+  },
+  "potassium": {
+    "name": "Potassium",
+    "role": "Helps regulate fluid balance and supports muscle and nerve function.",
+    "sources": [
+      "bananas",
+      "vegetables (e.g. broccoli, parsnips)",
+      "beans and pulses",
+      "nuts and seeds",
+      "fish",
+      "beef",
+      "chicken",
+      "turkey"
+    ],
+    "rdi": "3,500mg/day for adults",
+    "deficiency": "Can lead to weakness, confusion, and heart rhythm issues.",
+    "overdose": "Too much potassium may cause nausea, stomach pain, or diarrhoea. Older people are more sensitive to harm."
+  },
+  "phosphorus": {
+    "name": "Phosphorus",
+    "role": "Helps build strong bones and teeth and release energy from food.",
+    "sources": [
+      "red meat",
+      "dairy foods",
+      "fish",
+      "poultry",
+      "bread",
+      "brown rice",
+      "oats"
+    ],
+    "rdi": "550mg/day for adults",
+    "deficiency": "Rare, but could affect bone health.",
+    "overdose": "High doses may reduce calcium levels and harm bones."
+  },
+  "selenium": {
+    "name": "Selenium",
+    "role": "Supports immune function, reproduction, and protects cells from damage.",
+    "sources": [
+      "brazil nuts",
+      "fish",
+      "meat",
+      "eggs"
+    ],
+    "rdi": "75µg/day for men; 60µg/day for women",
+    "deficiency": "Can impair immune and reproductive functions.",
+    "overdose": "Too much causes selenosis (hair/nail loss). Max safe dose: 350µg/day."
+  },
+  "copper": {
+    "name": "Copper",
+    "role": "Helps produce red and white blood cells and supports immune and brain function.",
+    "sources": [
+      "nuts",
+      "shellfish",
+      "offal"
+    ],
+    "rdi": "1.2mg/day for adults",
+    "deficiency": "Can affect immune response and cause anaemia.",
+    "overdose": "More than 10mg/day may cause stomach pain, nausea, and liver/kidney damage."
+  },
+  "chromium": {
+    "name": "Chromium",
+    "role": "Supports the metabolism of nutrients like carbohydrates, fats, and proteins.",
+    "sources": [
+      "meat",
+      "nuts",
+      "cereal grains"
+    ],
+    "rdi": "Approx. 25µg/day for adults",
+    "deficiency": "Not well established in healthy people.",
+    "overdose": "Up to 10mg/day is considered safe. Excess may affect kidney/liver function."
+  },
+  "manganese": {
+    "name": "Manganese",
+    "role": "Activates enzymes that help with food metabolism and antioxidant defence.",
+    "sources": [
+      "bread",
+      "nuts",
+      "wholegrain cereals",
+      "peas",
+      "green vegetables"
+    ],
+    "rdi": null,
+    "note": "No official UK RDI; generally sufficient from a balanced diet.",
+    "deficiency": "Rare, but long-term lack may affect bone and enzyme health.",
+    "overdose": "Over 4mg/day (0.5mg/day in older adults) may cause nerve damage and fatigue."
+  },
+  "molybdenum": {
+    "name": "Molybdenum",
+    "role": "Helps activate enzymes for DNA repair and metabolism.",
+    "sources": [
+      "vegetables (especially above-ground)",
+      "legumes",
+      "grains"
+    ],
+    "rdi": null,
+    "note": "No official UK RDI; generally sufficient from a balanced diet.",
+    "deficiency": "Extremely rare with normal diet.",
+    "overdose": "High supplement use may cause joint pain. Food sources are safe."
+  },
+  "sodium_chloride": {
+    "name": "Sodium Chloride (Salt)",
+    "role": "Maintains fluid balance and aids digestion via chloride.",
+    "sources": [
+      "processed meats",
+      "cheese",
+      "bread",
+      "breakfast cereals",
+      "tinned vegetables with added salt"
+    ],
+    "rdi": "No more than 6g/day salt (2.4g sodium)",
+    "deficiency": "Rare in modern diets. May cause low blood pressure or cramps.",
+    "overdose": "Too much salt raises blood pressure → risk of heart attack and stroke."
+  },
+  "beta_carotene": {
+    "name": "Beta-Carotene",
+    "role": "Converted to vitamin A in the body to support vision, skin, and immunity.",
+    "sources": [
+      "spinach",
+      "carrots",
+      "red peppers",
+      "mango",
+      "papaya",
+      "apricots"
+    ],
+    "rdi": "No specific RDI; varies with vitamin A need",
+    "deficiency": "Covered under vitamin A deficiency.",
+    "overdose": "Food sources are safe. Supplements raise lung cancer risk in smokers. Max: 7mg/day unless advised."
+  },
+  "vitamin_b1": {
+    "name": "Thiamin (Vitamin B1)",
+    "role": "Helps the body break down and release energy from food and keep the nervous system healthy.",
+    "sources": ["peas", "bananas", "oranges", "nuts", "wholegrain breads", "fortified breakfast cereals", "liver (avoid if pregnant)"],
+    "rdi": "1mg/day for men, 0.8mg/day for women",
+    "deficiency": "Can cause fatigue, irritability, reduced reflexes, and in severe cases, beriberi.",
+    "overdose": "Taking up to 100mg per day in supplements is unlikely to cause harm."
+  },
+  "vitamin_b2": {
+    "name": "Riboflavin (Vitamin B2)",
+    "role": "Helps keep skin, eyes and the nervous system healthy and release energy from food.",
+    "sources": ["milk", "eggs", "fortified breakfast cereals", "mushrooms", "plain yoghurt"],
+    "rdi": "1.3mg/day for men, 1.1mg/day for women",
+    "deficiency": "May cause sore throat, cracked lips, dry skin, and inflammation of the tongue.",
+    "overdose": "Taking up to 40mg per day in supplements is unlikely to cause harm."
+  },
+  "vitamin_b3": {
+    "name": "Niacin (Vitamin B3)",
+    "role": "Helps the body release energy from food and keep the nervous system and skin healthy.",
+    "sources": ["meat", "fish", "wheat flour", "eggs"],
+    "rdi": "16.5mg/day for men, 13.2mg/day for women",
+    "deficiency": "Severe deficiency leads to pellagra — symptoms include diarrhoea, dermatitis, and dementia.",
+    "overdose": "Nicotinic acid in high doses may cause skin flushes or liver damage. Up to 17mg/day of nicotinic acid or 500mg/day of nicotinamide is unlikely to cause harm."
+  },
+  "pantothenic_acid": {
+    "name": "Pantothenic Acid",
+    "role": "Helps the body release energy from food.",
+    "sources": ["chicken", "beef", "liver (avoid if pregnant)", "kidneys", "eggs", "mushrooms", "avocado", "fortified breakfast cereals"],
+    "rdi": "No official UK RDI; generally sufficient from a balanced diet",
+    "deficiency": "Very rare, but can cause fatigue, irritability, and numbness.",
+    "overdose": "Up to 200mg per day in supplements is unlikely to cause harm."
+  },
+  "vitamin_b6": {
+    "name": "Vitamin B6",
+    "role": "Helps the body use and store energy from protein and carbohydrates and form haemoglobin.",
+    "sources": ["pork", "chicken", "turkey", "fish", "peanuts", "soya beans", "wheatgerm", "oats", "bananas", "milk", "fortified breakfast cereals"],
+    "rdi": "1.4mg/day for men, 1.2mg/day for women",
+    "deficiency": "Can cause irritability, depression, confusion, and in severe cases, a weakened immune system.",
+    "overdose": "Doses above 10mg/day may be harmful. Long-term use of 200mg/day or more can cause peripheral neuropathy (nerve damage)."
+  },
+  "vitamin_b7": {
+    "name": "Biotin (Vitamin B7)",
+    "role": "Helps the body make fatty acids.",
+    "sources": ["found in many foods at low levels", "produced by gut bacteria"],
+    "rdi": "No official UK RDI; generally sufficient from a balanced diet",
+    "deficiency": "Rare, but may lead to hair loss, skin rash, and brittle nails.",
+    "overdose": "Up to 0.9mg per day in supplements is unlikely to cause harm."
+  },
+  "vitamin_b9": {
+    "name": "Folate (Vitamin B9)",
+    "role": "Helps form healthy red blood cells and reduce risk of neural tube defects in unborn babies.",
+    "sources": ["broccoli", "brussels sprouts", "leafy greens (e.g. cabbage, kale, spinach)", "peas", "chickpeas", "kidney beans", "liver (avoid if pregnant)", "fortified breakfast cereals"],
+    "rdi": "200µg/day for adults",
+    "deficiency": "Can lead to folate deficiency anaemia.",
+    "overdose": "Doses above 1mg/day can mask the symptoms of vitamin B12 deficiency."
+  },
+  "vitamin_b12": {
+    "name": "Vitamin B12",
+    "role": "Helps make red blood cells, maintain the nervous system, and use folate.",
+    "sources": ["meat", "fish", "milk", "cheese", "eggs", "fortified breakfast cereals"],
+    "rdi": "1.5µg/day for adults",
+    "deficiency": "Can lead to vitamin B12 deficiency anaemia.",
+    "overdose": "There is no evidence of harm from high doses. Up to 2mg per day in supplements is considered safe."
+  }
+}

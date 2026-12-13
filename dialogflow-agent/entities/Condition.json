@@ -1,0 +1,9 @@
+{
+  "id": "31d7f2ac-ec5e-40d6-b7bf-286e024f813c",
+  "name": "Condition",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": true,
+  "allowFuzzyExtraction": true
+}

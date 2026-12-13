@@ -1,0 +1,9 @@
+{
+  "id": "3c544d6a-57da-4f5c-96a3-ed2b8fe23296",
+  "name": "nutrient",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": true,
+  "allowFuzzyExtraction": false
+}

@@ -1,0 +1,9 @@
+{
+  "id": "c51ee280-b2f2-4a84-b4f8-96e3eb67fa98",
+  "name": "food",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": true,
+  "allowFuzzyExtraction": false
+}

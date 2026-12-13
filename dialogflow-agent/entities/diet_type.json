@@ -1,0 +1,9 @@
+{
+  "id": "d956804c-3561-4744-ab18-363f60bfa8c8",
+  "name": "diet_type",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": false,
+  "allowFuzzyExtraction": true
+}

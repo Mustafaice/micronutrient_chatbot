@@ -1,0 +1,27 @@
+[
+  {
+    "value": "breakfast",
+    "synonyms": [
+      "breakfast",
+      "brekkie, morning meal",
+      "break fast"
+    ]
+  },
+  {
+    "value": "main meal",
+    "synonyms": [
+      "main meal",
+      "lunch",
+      "dinner",
+      "meal"
+    ]
+  },
+  {
+    "value": "snack",
+    "synonyms": [
+      "snack",
+      "light meal",
+      "something small"
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "id": "3bb38871-42b8-4491-b746-5b8973ae220f",
+  "name": "age",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": true,
+  "allowFuzzyExtraction": true
+}

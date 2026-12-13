@@ -1,0 +1,420 @@
+[
+  {
+    "id": "79dc6c8a-d63a-4347-b302-b1e996baf6a3",
+    "data": [
+      {
+        "text": "how much ",
+        "userDefined": false
+      },
+      {
+        "text": "iron",
+        "meta": "@nutrient",
+        "alias": "nutrient",
+        "userDefined": false
+      },
+      {
+        "text": " in ",
+        "userDefined": false
+      },
+      {
+        "text": "kidney beans",
+        "meta": "@food",
+        "alias": "food",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "33a32270-9bfe-4373-9ae0-085d8b9c7e10",
+    "data": [
+      {
+        "text": "Is ",
+        "userDefined": false
+      },
+      {
+        "text": "tofu",
+        "meta": "@food",
+        "alias": "food",
+        "userDefined": true
+      },
+      {
+        "text": " a good source of ",
+        "userDefined": false
+      },
+      {
+        "text": "iron",
+        "meta": "@nutrient",
+        "alias": "nutrient",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "683321fb-b900-400d-8ce6-9086cef007b5",
+    "data": [
+      {
+        "text": "Tell me the ",
+        "userDefined": false
+      },
+      {
+        "text": "iron",
+        "meta": "@nutrient",
+        "alias": "nutrient",
+        "userDefined": false
+      },
+      {
+        "text": " content of ",
+        "userDefined": false
+      },
+      {
+        "text": "chickpeas",
+        "meta": "@food",
+        "alias": "food",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "15dcad01-9cbf-48ee-9941-b30ea19560c8",
+    "data": [
+      {
+        "text": "how much ",
+        "userDefined": false
+      },
+      {
+        "text": "vitamin b12",
+        "meta": "@nutrient",
+        "alias": "nutrient",
+        "userDefined": false
+      },
+      {
+        "text": " in ",
+        "userDefined": false
+      },
+      {
+        "text": "salmon",
+        "meta": "@food",
+        "alias": "food",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "5520dca4-602e-47c7-bbf2-1bbde0f9e1db",
+    "data": [
+      {
+        "text": "whats the ",
+        "userDefined": false
+      },
+      {
+        "text": "vitimin C",
+        "meta": "@nutrient",
+        "alias": "nutrient",
+        "userDefined": true
+      },
+      {
+        "text": " in ",
+        "userDefined": false
+      },
+      {
+        "text": "oranges",
+        "meta": "@food",
+        "alias": "food",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "98ce058b-fd71-4785-9962-5b63d2b816b1",
+    "data": [
+      {
+        "text": "whats the ",
+        "userDefined": false
+      },
+      {
+        "text": "vitamin c",
+        "meta": "@nutrient",
+        "alias": "nutrient",
+        "userDefined": true
+      },
+      {
+        "text": " in a ",
+        "userDefined": false
+      },
+      {
+        "text": "kiwi",
+        "meta": "@food",
+        "alias": "food",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "381dd224-b3f6-4703-977b-e093b0cbe418",
+    "data": [
+      {
+        "text": "tell me the amount of ",
+        "userDefined": false
+      },
+      {
+        "text": "iron",
+        "meta": "@nutrient",
+        "alias": "nutrient",
+        "userDefined": false
+      },
+      {
+        "text": " in ",
+        "userDefined": false
+      },
+      {
+        "text": "beef",
+        "meta": "@food",
+        "alias": "food",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "af20a692-fd89-4c3f-8598-aa8e35c3a9d5",
+    "data": [
+      {
+        "text": "how much ",
+        "userDefined": false
+      },
+      {
+        "text": "calcium",
+        "meta": "@nutrient",
+        "alias": "nutrient",
+        "userDefined": true
+      },
+      {
+        "text": " in ",
+        "userDefined": false
+      },
+      {
+        "text": "cheese",
+        "meta": "@food",
+        "alias": "food",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "ae36a470-52e4-40e7-ba30-c4b661aee19a",
+    "data": [
+      {
+        "text": "how much ",
+        "userDefined": false
+      },
+      {
+        "text": "iron",
+        "meta": "@nutrient",
+        "alias": "nutrient",
+        "userDefined": false
+      },
+      {
+        "text": " in ",
+        "userDefined": false
+      },
+      {
+        "text": "tomatos",
+        "meta": "@food",
+        "alias": "food",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "681ba07f-e4f3-4369-a614-bd368cf9af2a",
+    "data": [
+      {
+        "text": "how much ",
+        "userDefined": false
+      },
+      {
+        "text": "vitamin D",
+        "meta": "@nutrient",
+        "alias": "nutrient",
+        "userDefined": true
+      },
+      {
+        "text": " in ",
+        "userDefined": false
+      },
+      {
+        "text": "eggs",
+        "meta": "@food",
+        "alias": "food",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "c021798e-0adf-4b6f-8261-85e242344c49",
+    "data": [
+      {
+        "text": "Is there ",
+        "userDefined": false
+      },
+      {
+        "text": "zinc",
+        "meta": "@nutrient",
+        "alias": "nutrient",
+        "userDefined": true
+      },
+      {
+        "text": " in ",
+        "userDefined": false
+      },
+      {
+        "text": "eggs",
+        "meta": "@food",
+        "alias": "food",
+        "userDefined": true
+      },
+      {
+        "text": "?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "b91efd5d-0ea2-4d16-9a49-7cf7687bfa3b",
+    "data": [
+      {
+        "text": "Tell me how much ",
+        "userDefined": false
+      },
+      {
+        "text": "calcium",
+        "meta": "@nutrient",
+        "alias": "nutrient",
+        "userDefined": true
+      },
+      {
+        "text": " ",
+        "userDefined": false
+      },
+      {
+        "text": "milk",
+        "meta": "@food",
+        "alias": "food",
+        "userDefined": true
+      },
+      {
+        "text": " has",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "82181c99-2d18-45c0-af5b-ab4644c99d35",
+    "data": [
+      {
+        "text": "Vitamin C",
+        "meta": "@nutrient",
+        "alias": "nutrient",
+        "userDefined": true
+      },
+      {
+        "text": " in a ",
+        "userDefined": false
+      },
+      {
+        "text": "kiwi",
+        "meta": "@food",
+        "alias": "food",
+        "userDefined": true
+      },
+      {
+        "text": "?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "7cb0200e-145c-44ea-b7c3-0c93db4649a3",
+    "data": [
+      {
+        "text": "How much ",
+        "userDefined": false
+      },
+      {
+        "text": "iron",
+        "meta": "@nutrient",
+        "alias": "nutrient",
+        "userDefined": true
+      },
+      {
+        "text": " is in ",
+        "userDefined": false
+      },
+      {
+        "text": "spinach",
+        "meta": "@food",
+        "alias": "food",
+        "userDefined": true
+      },
+      {
+        "text": "?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  }
+]

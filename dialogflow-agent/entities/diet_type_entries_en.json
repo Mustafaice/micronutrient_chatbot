@@ -1,0 +1,23 @@
+[
+  {
+    "value": "vegan",
+    "synonyms": [
+      "vegan",
+      "plant-based"
+    ]
+  },
+  {
+    "value": "vegetarian",
+    "synonyms": [
+      "vegetarian",
+      "veggie"
+    ]
+  },
+  {
+    "value": "omnivore",
+    "synonyms": [
+      "omnivore",
+      "no preference, anything"
+    ]
+  }
+]

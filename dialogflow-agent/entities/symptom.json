@@ -1,0 +1,9 @@
+{
+  "id": "906b3415-47a1-4ea8-9f04-62ae681c9e5e",
+  "name": "symptom",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": true,
+  "allowFuzzyExtraction": true
+}

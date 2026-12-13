@@ -1,0 +1,339 @@
+[
+  {
+    "id": "ca2e2894-5a7f-4bbd-af6b-f29a176b08f2",
+    "data": [
+      {
+        "text": "Why do we need ",
+        "userDefined": false
+      },
+      {
+        "text": "phosphorus",
+        "meta": "@nutrient",
+        "alias": "nutrient",
+        "userDefined": true
+      },
+      {
+        "text": "?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "d0d32b1c-9f74-47a5-ad98-91968fdcf999",
+    "data": [
+      {
+        "text": "Purpose of ",
+        "userDefined": false
+      },
+      {
+        "text": "vitamin K",
+        "meta": "@nutrient",
+        "alias": "nutrient",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "350367ec-db8c-4da6-8b67-1768d6b10cda",
+    "data": [
+      {
+        "text": "Role of ",
+        "userDefined": false
+      },
+      {
+        "text": "copper",
+        "meta": "@nutrient",
+        "alias": "nutrient",
+        "userDefined": true
+      },
+      {
+        "text": " in the body",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "0e47d0a9-ee4f-4e4c-8071-cd884829ed21",
+    "data": [
+      {
+        "text": "Explain what ",
+        "userDefined": false
+      },
+      {
+        "text": "selenium",
+        "meta": "@nutrient",
+        "alias": "nutrient",
+        "userDefined": true
+      },
+      {
+        "text": " does",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "9b119382-2979-4788-8af1-c10cf1ec391d",
+    "data": [
+      {
+        "text": "What does ",
+        "userDefined": false
+      },
+      {
+        "text": "iodine",
+        "meta": "@nutrient",
+        "alias": "nutrient",
+        "userDefined": true
+      },
+      {
+        "text": " do?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "81654469-1768-44e6-9731-ffe60fe41c49",
+    "data": [
+      {
+        "text": "What does ",
+        "userDefined": false
+      },
+      {
+        "text": "potassium",
+        "meta": "@nutrient",
+        "alias": "nutrient",
+        "userDefined": false
+      },
+      {
+        "text": " do?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "73c3b378-33d5-448c-bb4f-77312c675edd",
+    "data": [
+      {
+        "text": "Why is ",
+        "userDefined": false
+      },
+      {
+        "text": "calcium",
+        "meta": "@nutrient",
+        "alias": "nutrient",
+        "userDefined": false
+      },
+      {
+        "text": " important?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "ecebe317-070a-4a5a-b8f7-5275abb2f163",
+    "data": [
+      {
+        "text": "What is the benefit of ",
+        "userDefined": false
+      },
+      {
+        "text": "magnesium",
+        "meta": "@nutrient",
+        "alias": "nutrient",
+        "userDefined": false
+      },
+      {
+        "text": "?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "e357832e-4d5f-43a4-aaff-b204dbbb1db1",
+    "data": [
+      {
+        "text": "What is ",
+        "userDefined": false
+      },
+      {
+        "text": "vitamin E",
+        "meta": "@nutrient",
+        "alias": "nutrient",
+        "userDefined": false
+      },
+      {
+        "text": " good for?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "5bde3739-5f40-4ccf-bb2d-ebd2c3de519e",
+    "data": [
+      {
+        "text": "How does ",
+        "userDefined": false
+      },
+      {
+        "text": "zinc",
+        "meta": "@nutrient",
+        "alias": "nutrient",
+        "userDefined": false
+      },
+      {
+        "text": " help the body?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "f1864bbb-8e87-404b-80e8-a83eaa379b1b",
+    "data": [
+      {
+        "text": "What\u0027s the function of ",
+        "userDefined": false
+      },
+      {
+        "text": "iron",
+        "meta": "@nutrient",
+        "alias": "nutrient",
+        "userDefined": false
+      },
+      {
+        "text": "?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "d8be98e6-056a-4cba-bfac-0561a1a5bf72",
+    "data": [
+      {
+        "text": "Tell me about the role of ",
+        "userDefined": false
+      },
+      {
+        "text": "vitamin C",
+        "meta": "@nutrient",
+        "alias": "nutrient",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "80ef3cca-19d1-44a3-8710-c6e2017729ba",
+    "data": [
+      {
+        "text": "Why is ",
+        "userDefined": false
+      },
+      {
+        "text": "vitamin B12",
+        "meta": "@nutrient",
+        "alias": "nutrient",
+        "userDefined": false
+      },
+      {
+        "text": " important?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "0972229d-e565-44df-9d84-6f337e74301d",
+    "data": [
+      {
+        "text": "What does ",
+        "userDefined": false
+      },
+      {
+        "text": "vitamin D",
+        "meta": "@nutrient",
+        "alias": "nutrient",
+        "userDefined": false
+      },
+      {
+        "text": " do?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "20dda16a-6abc-480a-9fc1-0123742519cb",
+    "data": [
+      {
+        "text": "What does ",
+        "userDefined": false
+      },
+      {
+        "text": "vitamin A",
+        "meta": "@nutrient",
+        "alias": "nutrient",
+        "userDefined": false
+      },
+      {
+        "text": " do?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "id": "4eeb872b-9f6c-4a4b-a7cd-d30c6eb77001",
+  "name": "gender",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": true,
+  "allowFuzzyExtraction": false
+}

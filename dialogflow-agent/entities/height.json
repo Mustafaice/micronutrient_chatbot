@@ -1,0 +1,9 @@
+{
+  "id": "3dff53fa-9cf4-43a2-98e0-5d3bbbd4a82a",
+  "name": "height",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": true,
+  "allowFuzzyExtraction": true
+}

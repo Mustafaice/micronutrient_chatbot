@@ -1,0 +1,19 @@
+# Secrets - never commit these
+.env
+*.json.key
+dialogflow_key.json
+*service-account*.json
+credentials/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

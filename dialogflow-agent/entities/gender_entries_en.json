@@ -1,0 +1,16 @@
+[
+  {
+    "value": "male",
+    "synonyms": [
+      "male",
+      "man, boy, guy"
+    ]
+  },
+  {
+    "value": "female",
+    "synonyms": [
+      "female",
+      "woman, girl, lady"
+    ]
+  }
+]

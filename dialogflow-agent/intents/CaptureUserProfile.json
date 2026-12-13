@@ -1,0 +1,119 @@
+{
+  "id": "7832477e-3fbf-425f-bac2-e10a26f84e8e",
+  "name": "CaptureUserProfile",
+  "contexts": [
+    "awaiting_user_profile"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "user_profile",
+          "lifespan": 50
+        }
+      ],
+      "parameters": [
+        {
+          "id": "a509763b-a722-479c-968a-cb4feb31a7c3",
+          "name": "gender",
+          "required": true,
+          "dataType": "@gender",
+          "value": "$gender",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [
+            {
+              "lang": "en",
+              "value": "are you male or female"
+            }
+          ],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        },
+        {
+          "id": "04400ae5-87da-4853-b213-d7630e925ae3",
+          "name": "age",
+          "required": true,
+          "dataType": "@sys.age",
+          "value": "$age",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [
+            {
+              "lang": "en",
+              "value": "how old are"
+            },
+            {
+              "lang": "en",
+              "value": "what is your age?"
+            }
+          ],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        },
+        {
+          "id": "4064bc93-3945-4e03-a5d9-1f55ac8e4612",
+          "name": "weight",
+          "required": true,
+          "dataType": "@sys.number",
+          "value": "$weight",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [
+            {
+              "lang": "en",
+              "value": "what is your weight (in KG)"
+            }
+          ],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        },
+        {
+          "id": "99c2a83d-a799-47cb-95fb-213f03229527",
+          "name": "height",
+          "required": true,
+          "dataType": "@sys.number",
+          "value": "$height",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [
+            {
+              "lang": "en",
+              "value": "what is your height in centimetres(cm)"
+            }
+          ],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "en",
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

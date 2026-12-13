@@ -1,0 +1,56 @@
+{
+  "id": "4c0a371e-bae3-479b-9272-12de0e6d300c",
+  "name": "CheckMicronutrientCondition",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "awaiting_food_confirmation",
+          "lifespan": 1
+        },
+        {
+          "name": "nutrition_context",
+          "lifespan": 20
+        }
+      ],
+      "parameters": [
+        {
+          "id": "787e7305-24e6-4d72-827c-63f4c95b6bfa",
+          "name": "symptom",
+          "required": false,
+          "dataType": "@symptom",
+          "value": "$symptom",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "en",
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}
