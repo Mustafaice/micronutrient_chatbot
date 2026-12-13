@@ -1,10 +1,3 @@
-"""MicronutrientBot - Flask app.
-
-Two jobs:
-  1. Serves the web chat page and forwards each message to Dialogflow (/send-message).
-  2. Acts as the Dialogflow fulfilment webhook, routing each matched intent
-     to the right handler in services/intent_handlers (/webhook).
-"""
 import os
 import uuid
 
@@ -39,9 +32,7 @@ from services.knowledge_service import load_general_nutrition_knowledge
 from services.intent_handlers.meal_handlers import handle_meal_suggestion
 from services.utils import handle_no_intent
 
-# Configuration comes from environment variables - no secrets in the code.
-# GOOGLE_APPLICATION_CREDENTIALS (path to the service-account JSON) is read
-# directly by the Google client library.
+# keys come from env vars (see .env.example)
 DIALOGFLOW_PROJECT_ID = os.environ.get("DIALOGFLOW_PROJECT_ID", "")
 DIALOGFLOW_LANGUAGE_CODE = "en"
 
@@ -50,9 +41,7 @@ app.secret_key = os.environ.get("FLASK_SECRET_KEY") or os.urandom(32)
 
 
 def get_session_id():
-    """Give each browser its own Dialogflow session, so users don't share a
-    conversation or profile. Stored in a signed cookie; cleared when the
-    browser session ends."""
+    # one dialogflow session per browser so users don't share a conversation
     if "dialogflow_session_id" not in session:
         session["dialogflow_session_id"] = str(uuid.uuid4())
     return session["dialogflow_session_id"]
@@ -178,7 +167,6 @@ def webhook():
 
 @app.route("/health")
 def health():
-    """Simple health check for Docker / cloud hosting."""
     return jsonify({"status": "ok"})
 
 

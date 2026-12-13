@@ -1,9 +1,4 @@
-"""Offline tests for the Dialogflow webhook.
-
-These send the same JSON that Dialogflow sends and check the replies.
-They only cover intents answered from local data, so no API keys or
-network access are needed.
-"""
+# sends fake dialogflow requests to the webhook - only intents that use local data
 import pytest
 
 from app import app

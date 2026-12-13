@@ -2,7 +2,6 @@ import os
 import pandas as pd
 
 
-# Folder is "Meals" - the exact case matters on Linux (Docker / cloud hosting).
 MEAL_DATA_DIR = os.path.join(os.path.dirname(__file__), "data", "Meals")
 
 

@@ -3,7 +3,6 @@ import os
 import requests
 from difflib import get_close_matches
 
-# Get a free key at https://fdc.nal.usda.gov/api-key-signup. DEMO_KEY works for light testing.
 API_KEY = os.environ.get("USDA_API_KEY", "DEMO_KEY")
 SEARCH_URL = "https://api.nal.usda.gov/fdc/v1/foods/search"
 DETAIL_URL = "https://api.nal.usda.gov/fdc/v1/food/{}"
